@@ -1,0 +1,4 @@
+"Reference","Value","Footprint","Datasheet","Qty","DNP","Exclude from BOM","Exclude from Board"
+"A2","RaspberryPi_Pico","Module:RaspberryPi_Pico_Common_Unspecified","https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf","1","","",""
+"D1,D2,D3,D4,D5,D6,D7,D8,D9","Diode","Diode_SMD:D_SOD-123","","9","","",""
+"S1,S2,S3,S4,S5,S6,S7,S8,S9","Keyswitch","ScottoKeebs_MX:MX_PCB_1.00u","~","9","","",""
